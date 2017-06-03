@@ -1,4 +1,5 @@
 SGX Reading List
 
-# Title | Venue | link
+Title | Venue | link
 --- |---|---
+
